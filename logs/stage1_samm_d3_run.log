@@ -1,0 +1,13 @@
+2026-04-17 16:50:17,713 | INFO | script=D:\path2\preprocess\event_density.py
+2026-04-17 16:50:17,714 | INFO | work_root=D:\path2
+2026-04-17 16:50:17,714 | INFO | log_path=D:\path2\logs\stage1_samm_d3_run.log
+2026-04-17 16:50:17,714 | INFO | python=C:\Users\win11\miniconda3\envs\minima\python.exe
+2026-04-17 16:50:17,740 | INFO | cuda_available=True
+2026-04-17 16:50:17,748 | INFO | cuda_name=NVIDIA GeForce RTX 5060
+2026-04-17 16:50:18,339 | INFO | dataset=samm mode=D3 clips=133 out_dir=D:\path2\cache\event_density\SAMM
+2026-04-17 16:50:18,340 | INFO | flow_dir=D:\path1\outputs\samm_shared_box_baseline_v1\whole_flow
+2026-04-17 16:50:18,490 | INFO | combined_csv=C:\Users\win11\Desktop\evet_camera\code\HTNet\combined_3_class2_for_optical_flow.csv
+2026-04-17 16:50:18,490 | INFO | detector_device=cuda:0
+2026-04-17 16:50:18,490 | INFO | out_size=(28, 28)
+2026-04-17 16:50:51,978 | INFO | SAMM done mode=D3 ok=133 skip=0 elapsed=33.44s
+2026-04-17 16:50:51,980 | INFO | summary={"dataset": "samm", "mode": "D3", "status": "ok", "clip_count": 133, "ok_count": 133, "existing_count": 0, "skip_count": 0, "elapsed_seconds": 33.441649198532104, "out_size": [28, 28], "flow_dir": "D:\\path1\\outputs\\samm_shared_box_baseline_v1\\whole_flow", "combined_csv": "C:\\Users\\win11\\Desktop\\evet_camera\\code\\HTNet\\combined_3_class2_for_optical_flow.csv", "samm_root": "C:\\Users\\win11\\Desktop\\evet_camera\\code\\EventMER_v2\\data\\SAMM", "detector_device": "cuda:0", "cache_size_bytes": 1817038, "visualizations": [], "manifest_path": "D:\\path2\\cache\\event_density\\SAMM\\manifest_D3.csv", "skip_log_path": "D:\\path2\\cache\\event_density\\SAMM\\skips_D3.jsonl"}

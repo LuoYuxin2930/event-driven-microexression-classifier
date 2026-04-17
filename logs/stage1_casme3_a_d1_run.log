@@ -1,0 +1,8 @@
+2026-04-17 16:51:12,455 | INFO | script=D:\path2\preprocess\event_density.py
+2026-04-17 16:51:12,455 | INFO | work_root=D:\path2
+2026-04-17 16:51:12,455 | INFO | log_path=D:\path2\logs\stage1_casme3_a_d1_run.log
+2026-04-17 16:51:12,455 | INFO | python=C:\Users\win11\miniconda3\envs\minima\python.exe
+2026-04-17 16:51:12,476 | INFO | cuda_available=True
+2026-04-17 16:51:12,482 | INFO | cuda_name=NVIDIA GeForce RTX 5060
+2026-04-17 16:51:12,595 | WARNING | CASME3_A blocked for mode=D1 because no ROS bag reader is available in the current Stage 1 environment.
+2026-04-17 16:51:12,596 | INFO | summary={"dataset": "casme3_a", "mode": "D1", "status": "blocked", "reason": "raw_bag_reader_unavailable", "out_size": [28, 28], "casme3_root": "D:\\BaiduNetdiskDownload\\Compressed_version2_wholeDataset\\part_A_split", "bag_count_probe": 582, "first_bag": "D:\\BaiduNetdiskDownload\\Compressed_version2_wholeDataset\\part_A_split\\spNO.10_a.bag", "import_errors": {"rosbag": "ModuleNotFoundError(\"No module named 'rosbag'\")", "rosbags": "ModuleNotFoundError(\"No module named 'rosbags'\")"}, "cache_size_bytes": 0}

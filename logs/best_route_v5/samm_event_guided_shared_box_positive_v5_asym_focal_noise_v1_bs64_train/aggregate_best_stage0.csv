@@ -1,0 +1,5 @@
+seed,uar,acc,uf1,elapsed_seconds,metrics_path
+1234,0.762430,0.872180,0.797138,9042.20,"D:\path1\outputs\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\seed_1234\metrics_best.json"
+2025,0.740412,0.864662,0.795408,8379.06,"D:\path1\outputs\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\seed_2025\metrics_best.json"
+3407,0.834671,0.887218,0.838014,7870.57,"D:\path1\outputs\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\seed_3407\metrics_best.json"
+42,0.777406,0.864662,0.804965,10968.56,"D:\path1\outputs\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\seed_42\metrics_best.json"

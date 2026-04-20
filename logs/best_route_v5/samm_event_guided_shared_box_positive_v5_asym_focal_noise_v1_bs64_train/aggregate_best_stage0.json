@@ -1,0 +1,57 @@
+{
+  "method": "v5",
+  "display_name": "event_guided_v5_bs64_asym_focal_noise_v1",
+  "num_seeds": 4,
+  "seeds": [
+    1234,
+    2025,
+    3407,
+    42
+  ],
+  "uar": {
+    "mean": 0.7787300260126347,
+    "std": 0.04027022655096139
+  },
+  "acc": {
+    "mean": 0.8721804511278195,
+    "std": 0.010633184679496928
+  },
+  "uf1": {
+    "mean": 0.8088813057558528,
+    "std": 0.019862131797501084
+  },
+  "rows": [
+    {
+      "seed": 1234,
+      "uar": 0.7624303232998885,
+      "acc": 0.8721804511278195,
+      "uf1": 0.7971379428964568,
+      "elapsed_seconds": 9042.202661037445,
+      "metrics_path": "D:\\path1\\outputs\\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\\seed_1234\\metrics_best.json"
+    },
+    {
+      "seed": 2025,
+      "uar": 0.74041248606466,
+      "acc": 0.8646616541353384,
+      "uf1": 0.7954082560465539,
+      "elapsed_seconds": 8379.06297492981,
+      "metrics_path": "D:\\path1\\outputs\\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\\seed_2025\\metrics_best.json"
+    },
+    {
+      "seed": 3407,
+      "uar": 0.8346711259754738,
+      "acc": 0.8872180451127819,
+      "uf1": 0.8380144850733086,
+      "elapsed_seconds": 7870.569537401199,
+      "metrics_path": "D:\\path1\\outputs\\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\\seed_3407\\metrics_best.json"
+    },
+    {
+      "seed": 42,
+      "uar": 0.7774061687105166,
+      "acc": 0.8646616541353384,
+      "uf1": 0.8049645390070922,
+      "elapsed_seconds": 10968.557264328003,
+      "metrics_path": "D:\\path1\\outputs\\samm_event_guided_shared_box_positive_v5_asym_focal_noise_v1_bs64_train\\seed_42\\metrics_best.json"
+    }
+  ]
+}

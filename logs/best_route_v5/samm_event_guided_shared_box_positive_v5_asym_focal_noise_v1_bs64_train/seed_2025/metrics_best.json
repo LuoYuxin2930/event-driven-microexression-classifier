@@ -1,0 +1,593 @@
+{
+  "seed": 2025,
+  "epochs": 100,
+  "batch_size": 64,
+  "learning_rate": 5e-05,
+  "device": "cpu",
+  "prepared_dir": "C:\\Users\\win11\\Desktop\\evet_camera\\code\\HTNet\\path1\\prepared\\samm_133_three_norm_u_v_os",
+  "whole_flow_dir": "D:\\path1\\outputs\\samm_event_guided_shared_box_positive_v5\\guided_whole_flow",
+  "combined_images_dir": "C:\\Users\\win11\\Desktop\\evet_camera\\code\\HTNet\\datasets\\combined_datasets_whole",
+  "combined_csv": "C:\\Users\\win11\\Desktop\\evet_camera\\code\\HTNet\\combined_3_class2_for_optical_flow.csv",
+  "num_subjects": 28,
+  "num_samples": 133,
+  "elapsed_seconds": 8379.06297492981,
+  "loss_type": "asym_focal",
+  "class_weight_mode": "inverse_sqrt",
+  "class_balance_beta": 0.995,
+  "label_smoothing": 0.0,
+  "neg_weight_scale": 0.9,
+  "pos_weight_scale": 1.15,
+  "sur_weight_scale": 1.15,
+  "gamma_negative": 2.0,
+  "gamma_positive": 1.25,
+  "gamma_surprise": 1.25,
+  "noise_std": 1.0,
+  "noise_final_scale": 0.5,
+  "noise_prob": 1.0,
+  "subject_results": [
+    {
+      "subject": "006",
+      "num_train": 122,
+      "num_test": 11,
+      "best_epoch": 97,
+      "final_acc": 0.36363636363636365,
+      "best_acc": 0.8181818181818182,
+      "final_loss": 1.1553937196731567,
+      "best_loss": 1.2384740114212036,
+      "train_class_counts": [
+        83,
+        26,
+        13
+      ],
+      "train_class_weights": [
+        0.46071115136146545,
+        1.0518078804016113,
+        1.4874809980392456
+      ]
+    },
+    {
+      "subject": "007",
+      "num_train": 125,
+      "num_test": 8,
+      "best_epoch": 14,
+      "final_acc": 0.125,
+      "best_acc": 0.75,
+      "final_loss": 4.669968605041504,
+      "best_loss": 0.5779085755348206,
+      "train_class_counts": [
+        91,
+        21,
+        13
+      ],
+      "train_class_weights": [
+        0.4261007010936737,
+        1.1333881616592407,
+        1.4405113458633423
+      ]
+    },
+    {
+      "subject": "009",
+      "num_train": 129,
+      "num_test": 4,
+      "best_epoch": 100,
+      "final_acc": 0.75,
+      "best_acc": 0.75,
+      "final_loss": 0.3588348627090454,
+      "best_loss": 0.3588348627090454,
+      "train_class_counts": [
+        89,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.45552578568458557,
+        1.0769028663635254,
+        1.4675713777542114
+      ]
+    },
+    {
+      "subject": "010",
+      "num_train": 129,
+      "num_test": 4,
+      "best_epoch": 99,
+      "final_acc": 0.5,
+      "best_acc": 1.0,
+      "final_loss": 0.17749841511249542,
+      "best_loss": 0.05278744548559189,
+      "train_class_counts": [
+        88,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.465426504611969,
+        1.0941102504730225,
+        1.4404631853103638
+      ]
+    },
+    {
+      "subject": "011",
+      "num_train": 113,
+      "num_test": 20,
+      "best_epoch": 47,
+      "final_acc": 0.65,
+      "best_acc": 0.75,
+      "final_loss": 0.7590972781181335,
+      "best_loss": 0.30000314116477966,
+      "train_class_counts": [
+        79,
+        19,
+        15
+      ],
+      "train_class_weights": [
+        0.4588625133037567,
+        1.1955690383911133,
+        1.3455685377120972
+      ]
+    },
+    {
+      "subject": "012",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 90,
+      "final_acc": 0.3333333333333333,
+      "best_acc": 1.0,
+      "final_loss": 0.2710704803466797,
+      "best_loss": 0.06476131081581116,
+      "train_class_counts": [
+        90,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.453371524810791,
+        1.0778146982192993,
+        1.4688138961791992
+      ]
+    },
+    {
+      "subject": "013",
+      "num_train": 127,
+      "num_test": 6,
+      "best_epoch": 99,
+      "final_acc": 0.6666666666666666,
+      "best_acc": 1.0,
+      "final_loss": 0.18329878151416779,
+      "best_loss": 0.019868923351168633,
+      "train_class_counts": [
+        86,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4699643850326538,
+        1.092151403427124,
+        1.4378840923309326
+      ]
+    },
+    {
+      "subject": "014",
+      "num_train": 123,
+      "num_test": 10,
+      "best_epoch": 65,
+      "final_acc": 0.3,
+      "best_acc": 0.7,
+      "final_loss": 5.086672306060791,
+      "best_loss": 0.6254198551177979,
+      "train_class_counts": [
+        90,
+        19,
+        14
+      ],
+      "train_class_weights": [
+        0.42730480432510376,
+        1.1883312463760376,
+        1.3843640089035034
+      ]
+    },
+    {
+      "subject": "015",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 88,
+      "final_acc": 0.6666666666666666,
+      "best_acc": 1.0,
+      "final_loss": 0.32507964968681335,
+      "best_loss": 0.19001944363117218,
+      "train_class_counts": [
+        90,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.453371524810791,
+        1.0778146982192993,
+        1.4688138961791992
+      ]
+    },
+    {
+      "subject": "016",
+      "num_train": 128,
+      "num_test": 5,
+      "best_epoch": 74,
+      "final_acc": 0.8,
+      "best_acc": 1.0,
+      "final_loss": 0.3149924874305725,
+      "best_loss": 0.08751131594181061,
+      "train_class_counts": [
+        90,
+        25,
+        13
+      ],
+      "train_class_weights": [
+        0.4420561194419861,
+        1.0717265605926514,
+        1.4862173795700073
+      ]
+    },
+    {
+      "subject": "017",
+      "num_train": 129,
+      "num_test": 4,
+      "best_epoch": 99,
+      "final_acc": 0.5,
+      "best_acc": 0.75,
+      "final_loss": 0.5084249377250671,
+      "best_loss": 1.0576379299163818,
+      "train_class_counts": [
+        89,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.45552578568458557,
+        1.0769028663635254,
+        1.4675713777542114
+      ]
+    },
+    {
+      "subject": "018",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 78,
+      "final_acc": 0.6666666666666666,
+      "best_acc": 1.0,
+      "final_loss": 1.6205083131790161,
+      "best_loss": 0.24054552614688873,
+      "train_class_counts": [
+        90,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.453371524810791,
+        1.0778146982192993,
+        1.4688138961791992
+      ]
+    },
+    {
+      "subject": "019",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 0.11090150475502014,
+      "best_loss": 0.11090150475502014,
+      "train_class_counts": [
+        92,
+        25,
+        15
+      ],
+      "train_class_weights": [
+        0.4534672796726227,
+        1.1115403175354004,
+        1.4349924325942993
+      ]
+    },
+    {
+      "subject": "020",
+      "num_train": 129,
+      "num_test": 4,
+      "best_epoch": 50,
+      "final_acc": 0.25,
+      "best_acc": 1.0,
+      "final_loss": 0.6492166519165039,
+      "best_loss": 0.2469072937965393,
+      "train_class_counts": [
+        90,
+        24,
+        15
+      ],
+      "train_class_weights": [
+        0.45424884557724,
+        1.1239960193634033,
+        1.4217549562454224
+      ]
+    },
+    {
+      "subject": "021",
+      "num_train": 131,
+      "num_test": 2,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 0.012925216928124428,
+      "best_loss": 0.012925216928124428,
+      "train_class_counts": [
+        90,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.46102526783943176,
+        1.0960103273391724,
+        1.4429645538330078
+      ]
+    },
+    {
+      "subject": "022",
+      "num_train": 128,
+      "num_test": 5,
+      "best_epoch": 66,
+      "final_acc": 0.4,
+      "best_acc": 0.6,
+      "final_loss": 0.7940074801445007,
+      "best_loss": 0.361166387796402,
+      "train_class_counts": [
+        89,
+        24,
+        15
+      ],
+      "train_class_weights": [
+        0.45640653371810913,
+        1.123043417930603,
+        1.420549988746643
+      ]
+    },
+    {
+      "subject": "023",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 4.2400115489726886e-05,
+      "best_loss": 4.2400115489726886e-05,
+      "train_class_counts": [
+        91,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4588736295700073,
+        1.0969390869140625,
+        1.4441874027252197
+      ]
+    },
+    {
+      "subject": "024",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 95,
+      "final_acc": 0.0,
+      "best_acc": 1.0,
+      "final_loss": 0.3886408507823944,
+      "best_loss": 0.036663539707660675,
+      "train_class_counts": [
+        91,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4588736295700073,
+        1.0969390869140625,
+        1.4441874027252197
+      ]
+    },
+    {
+      "subject": "026",
+      "num_train": 124,
+      "num_test": 9,
+      "best_epoch": 64,
+      "final_acc": 0.6666666666666666,
+      "best_acc": 1.0,
+      "final_loss": 0.47975125908851624,
+      "best_loss": 0.037290751934051514,
+      "train_class_counts": [
+        83,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4770438075065613,
+        1.0890953540802002,
+        1.4338607788085938
+      ]
+    },
+    {
+      "subject": "028",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 44,
+      "final_acc": 0.0,
+      "best_acc": 1.0,
+      "final_loss": 1.6163524389266968,
+      "best_loss": 0.1471104770898819,
+      "train_class_counts": [
+        91,
+        26,
+        13
+      ],
+      "train_class_weights": [
+        0.44305387139320374,
+        1.05912184715271,
+        1.4978243112564087
+      ]
+    },
+    {
+      "subject": "030",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 75,
+      "final_acc": 0.0,
+      "best_acc": 1.0,
+      "final_loss": 0.3415236473083496,
+      "best_loss": 0.10338517278432846,
+      "train_class_counts": [
+        89,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.46320927143096924,
+        1.0950675010681152,
+        1.441723346710205
+      ]
+    },
+    {
+      "subject": "031",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 5.459517726791319e-09,
+      "best_loss": 5.459517726791319e-09,
+      "train_class_counts": [
+        91,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4588736295700073,
+        1.0969390869140625,
+        1.4441874027252197
+      ]
+    },
+    {
+      "subject": "032",
+      "num_train": 129,
+      "num_test": 4,
+      "best_epoch": 99,
+      "final_acc": 0.75,
+      "best_acc": 1.0,
+      "final_loss": 0.15020595490932465,
+      "best_loss": 0.03967598080635071,
+      "train_class_counts": [
+        88,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.465426504611969,
+        1.0941102504730225,
+        1.4404631853103638
+      ]
+    },
+    {
+      "subject": "033",
+      "num_train": 128,
+      "num_test": 5,
+      "best_epoch": 26,
+      "final_acc": 0.6,
+      "best_acc": 0.8,
+      "final_loss": 3.4302914142608643,
+      "best_loss": 0.2930338680744171,
+      "train_class_counts": [
+        88,
+        25,
+        15
+      ],
+      "train_class_weights": [
+        0.46208900213241577,
+        1.1077768802642822,
+        1.4301339387893677
+      ]
+    },
+    {
+      "subject": "034",
+      "num_train": 130,
+      "num_test": 3,
+      "best_epoch": 98,
+      "final_acc": 0.6666666666666666,
+      "best_acc": 1.0,
+      "final_loss": 0.07751720398664474,
+      "best_loss": 0.024271786212921143,
+      "train_class_counts": [
+        89,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.46320927143096924,
+        1.0950675010681152,
+        1.441723346710205
+      ]
+    },
+    {
+      "subject": "035",
+      "num_train": 125,
+      "num_test": 8,
+      "best_epoch": 51,
+      "final_acc": 0.75,
+      "best_acc": 0.875,
+      "final_loss": 0.8239047527313232,
+      "best_loss": 0.9480486512184143,
+      "train_class_counts": [
+        85,
+        26,
+        14
+      ],
+      "train_class_weights": [
+        0.4644804000854492,
+        1.0731130838394165,
+        1.4624066352844238
+      ]
+    },
+    {
+      "subject": "036",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 6.699108052998781e-05,
+      "best_loss": 6.699108052998781e-05,
+      "train_class_counts": [
+        91,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4588736295700073,
+        1.0969390869140625,
+        1.4441874027252197
+      ]
+    },
+    {
+      "subject": "037",
+      "num_train": 132,
+      "num_test": 1,
+      "best_epoch": 100,
+      "final_acc": 1.0,
+      "best_acc": 1.0,
+      "final_loss": 0.005897183436900377,
+      "best_loss": 0.005897183436900377,
+      "train_class_counts": [
+        91,
+        26,
+        15
+      ],
+      "train_class_weights": [
+        0.4588736295700073,
+        1.0969390869140625,
+        1.4441874027252197
+      ]
+    }
+  ],
+  "metric_set": "best",
+  "uar": 0.74041248606466,
+  "uf1": 0.7954082560465539,
+  "acc": 0.8646616541353384
+}
